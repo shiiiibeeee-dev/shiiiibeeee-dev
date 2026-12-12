@@ -1,0 +1,25 @@
+name: Profile effects
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/profile-effects.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-effects
+
+jobs:
+  effects:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: qwerty-ll/CustomizeYouProfile@v1
+        with:
+          effects: dino-run
+          style: neon
+          readme-position: bottom
