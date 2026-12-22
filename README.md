@@ -2,8 +2,8 @@
   ╔══════════════════════════════════════════════════════════════════════╗
   ║  SHIIIIBEEEE.DEV — Premium GitHub Profile README                     ║
   ║  Replace these placeholders before publishing:                       ║
-  ║    • YOUR_GITHUB_USERNAME   -> Your exact GitHub handle              ║
-  ║    • YOUR_INSTAGRAM_HANDLE  -> Your Instagram username               ║
+  ║    • GitHub    -> shiiiibeeee-dev                                  ║
+  ║    • Instagram -> nova.xd__                                        ║
   ║    • YOUR_REPO_NAME         -> Real repo names inside Featured Pins  ║
   ║  Full checklist & self-hosting notes: see SETUP.md                   ║
   ╚══════════════════════════════════════════════════════════════════════╝
@@ -43,20 +43,20 @@
     <img src="https://img.shields.io/badge/LinkedIn-0B0F1A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn — shibinks-hacktura" />
   </a>
   &nbsp;
-  <!-- TODO: Replace YOUR_INSTAGRAM_HANDLE with your real Instagram URL -->
-  <a href="https://instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0B0F1A?style=for-the-badge&logo=instagram&logoColor=A855F7" alt="Instagram (placeholder)" />
+  <!-- Instagram profile -->
+  <a href="https://instagram.com/nova.xd__" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-0B0F1A?style=for-the-badge&logo=instagram&logoColor=A855F7" alt="Instagram — nova.xd__" />
   </a>
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=F05A3F&style=for-the-badge" alt="GitHub profile views counter" />
+  <img src="https://komarev.com/ghpvc/?username=shiiiibeeee-dev&label=PROFILE+VIEWS&color=F05A3F&style=for-the-badge" alt="GitHub profile views counter" />
   &nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers" target="_blank">
-    <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=0B0F1A&logo=github&logoColor=A855F7" alt="GitHub followers badge" />
+  <a href="https://github.com/shiiiibeeee-dev?tab=followers" target="_blank">
+    <img src="https://img.shields.io/github/followers/shiiiibeeee-dev?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=0B0F1A&logo=github&logoColor=A855F7" alt="GitHub followers badge" />
   </a>
   &nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+  <a href="https://github.com/shiiiibeeee-dev" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-0B0F1A?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="GitHub profile" />
   </a>
 </p>
@@ -102,7 +102,7 @@
           &nbsp;·&nbsp;
           💼 <a href="https://www.linkedin.com/in/shibinks-hacktura/">LinkedIn</a>
           &nbsp;·&nbsp;
-          📸 <a href="https://instagram.com/YOUR_INSTAGRAM_HANDLE">Instagram (placeholder)</a>
+          📸 <a href="https://instagram.com/nova.xd__">Instagram</a>
         </sub>
       </p>
     </td>
@@ -217,12 +217,12 @@
 <details>
   <summary><sub><strong>GitHub Repository Pin Card Templates</strong> (expand to copy real repo cards)</sub></summary>
   <br />
-  <p><sub>Replace <code>YOUR_GITHUB_USERNAME</code> and <code>YOUR_REPO_NAME</code>, then move your chosen cards out of this block:</sub></p>
+  <p><sub>Replace <code>shiiiibeeee-dev</code> and <code>YOUR_REPO_NAME</code>, then move your chosen cards out of this block:</sub></p>
 
 ```html
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_NAME&bg_color=0b0f1a&title_color=f05a3f&icon_color=38bdf8&text_color=cbd5e1&border_color=1e293b" alt="Pinned repository card" />
+  <a href="https://github.com/shiiiibeeee-dev/YOUR_REPO_NAME">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shiiiibeeee-dev&repo=YOUR_REPO_NAME&bg_color=0b0f1a&title_color=f05a3f&icon_color=38bdf8&text_color=cbd5e1&border_color=1e293b" alt="Pinned repository card" />
   </a>
 </p>
 ```
@@ -242,16 +242,16 @@
     <tr>
       <td align="center" valign="middle">
         <img
-          src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0b0f1a&title_color=f05a3f&icon_color=38bdf8&text_color=cbd5e1&border_color=1e293b&ring_color=a855f7&rank_icon=github"
+          src="https://github-readme-stats.vercel.app/api?username=shiiiibeeee-dev&show_icons=true&bg_color=0b0f1a&title_color=f05a3f&icon_color=38bdf8&text_color=cbd5e1&border_color=1e293b&ring_color=a855f7&rank_icon=github"
           height="172"
-          alt="GitHub stats card for YOUR_GITHUB_USERNAME"
+          alt="GitHub stats card for shiiiibeeee-dev"
         />
       </td>
       <td align="center" valign="middle">
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&bg_color=0b0f1a&title_color=f05a3f&text_color=cbd5e1&border_color=1e293b"
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiiiibeeee-dev&layout=compact&langs_count=8&bg_color=0b0f1a&title_color=f05a3f&text_color=cbd5e1&border_color=1e293b"
           height="172"
-          alt="Most used languages card for YOUR_GITHUB_USERNAME"
+          alt="Most used languages card for shiiiibeeee-dev"
         />
       </td>
     </tr>
@@ -259,8 +259,8 @@
 
   <p>
     <img
-      src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&background=0B0F1A&border=1E293B&stroke=1E293B&ring=F05A3F&fire=F05A3F&currStreakNum=38BDF8&sideNums=A855F7&currStreakLabel=F05A3F&sideLabels=CBD5E1&dates=64748B&border_radius=12"
-      alt="GitHub streak stats for YOUR_GITHUB_USERNAME"
+      src="https://streak-stats.demolab.com/?user=shiiiibeeee-dev&background=0B0F1A&border=1E293B&stroke=1E293B&ring=F05A3F&fire=F05A3F&currStreakNum=38BDF8&sideNums=A855F7&currStreakLabel=F05A3F&sideLabels=CBD5E1&dates=64748B&border_radius=12"
+      alt="GitHub streak stats for shiiiibeeee-dev"
     />
   </p>
 </div>
@@ -277,7 +277,7 @@
   <!-- Activity Graph (active Cloudflare Workers endpoint) -->
   <p>
     <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=YOUR_GITHUB_USERNAME&bg_color=0b0f1a&color=94a3b8&line=38bdf8&point=f05a3f&area=true&area_color=a855f7&title_color=f05a3f&custom_title=Contribution%20Activity%20Graph&hide_border=true&radius=12"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shiiiibeeee-dev&bg_color=0b0f1a&color=94a3b8&line=38bdf8&point=f05a3f&area=true&area_color=a855f7&title_color=f05a3f&custom_title=Contribution%20Activity%20Graph&hide_border=true&radius=12"
       width="100%"
       alt="GitHub contribution activity graph"
     />
@@ -286,9 +286,9 @@
   <!-- Contribution Calendar -->
   <p><sub><strong>Contribution Calendar</strong></sub></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/f05a3f/YOUR_GITHUB_USERNAME" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/f05a3f/YOUR_GITHUB_USERNAME" />
-    <img width="92%" src="https://ghchart.rshah.org/f05a3f/YOUR_GITHUB_USERNAME" alt="GitHub contribution calendar heatmap" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/f05a3f/shiiiibeeee-dev" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/f05a3f/shiiiibeeee-dev" />
+    <img width="92%" src="https://ghchart.rshah.org/f05a3f/shiiiibeeee-dev" alt="GitHub contribution calendar heatmap" />
   </picture>
 
   <br /><br />
@@ -296,9 +296,9 @@
   <!-- Contribution Snake Animation (generated via .github/workflows/snake.yml) -->
   <p><sub><strong>Contribution Snake</strong></sub></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
-    <img width="100%" alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shiiiibeeee-dev/shiiiibeeee-dev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shiiiibeeee-dev/shiiiibeeee-dev/output/github-snake.svg" />
+    <img width="100%" alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/shiiiibeeee-dev/shiiiibeeee-dev/output/github-snake-dark.svg" />
   </picture>
 
   <br /><br />
@@ -307,7 +307,7 @@
   <p><sub><strong>Profile Achievement Badges</strong></sub></p>
   <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank">
     <img
-      src="https://trophy.ryglcloud.net/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6&margin-w=10&margin-h=10"
+      src="https://trophy.ryglcloud.net/?username=shiiiibeeee-dev&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6&margin-w=10&margin-h=10"
       alt="GitHub profile achievement trophies"
     />
   </a>
@@ -333,10 +333,10 @@
     </a>
   </p>
 
-  <!-- Instagram section placeholder — update URL once handle is ready -->
+  <!-- Instagram profile badge -->
   <p>
-    <a href="https://instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-Add_Your_URL_Here-0B0F1A?style=for-the-badge&logo=instagram&logoColor=A855F7&labelColor=0B0F1A&color=A855F7" alt="Instagram placeholder badge" />
+    <a href="https://instagram.com/nova.xd__" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-nova.xd____-0B0F1A?style=for-the-badge&logo=instagram&logoColor=A855F7&labelColor=0B0F1A&color=A855F7" alt="Instagram — nova.xd__" />
     </a>
   </p>
 </div>
