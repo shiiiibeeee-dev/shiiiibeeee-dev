@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="520" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091021"/>
+      <stop offset="100%" stop-color="#060811"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 150) scale(210)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="65%" stop-color="#A855F7" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="518" height="298" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="520" height="300" fill="url(#bg)"/>
+    <rect width="520" height="300" fill="url(#glowBlue)"/>
+
+    <!-- Window chrome -->
+    <rect width="520" height="36" fill="#0F1629"/>
+    <line x1="0" y1="36" x2="520" y2="36" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="18" r="4.5" fill="#F05A3F"/>
+    <circle cx="37" cy="18" r="4.5" fill="#A855F7"/>
+    <circle cx="52" cy="18" r="4.5" fill="#38BDF8"/>
+    <text x="260" y="22" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10.5" letter-spacing="0.8">MOBILE_STUDIO // FLUTTER UI</text>
+
+    <!-- Phone 1 (Left) -->
+    <g transform="translate(120 56)">
+      <rect width="124" height="196" rx="20" fill="#0B1120" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.7"/>
+      <rect x="42" y="8" width="40" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="14" y="26" width="96" height="44" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="0.7" stroke-opacity="0.5"/>
+      <rect x="24" y="38" width="46" height="6" rx="3" fill="#38BDF8" opacity="0.85"/>
+      <rect x="24" y="50" width="68" height="4" rx="2" fill="#475569"/>
+      <rect x="14" y="80" width="44" height="46" rx="9" fill="#13192B" stroke="#1E293B"/>
+      <rect x="66" y="80" width="44" height="46" rx="9" fill="#13192B" stroke="#1E293B"/>
+      <circle cx="36" cy="99" r="7" fill="#A855F7" opacity="0.7"/>
+      <circle cx="88" cy="99" r="7" fill="#F05A3F" opacity="0.75"/>
+      <rect x="22" y="112" width="28" height="4" rx="2" fill="#475569"/>
+      <rect x="74" y="112" width="28" height="4" rx="2" fill="#475569"/>
+      <rect x="14" y="138" width="96" height="22" rx="7" fill="url(#btnGrad)" opacity="0.9"/>
+      <rect x="34" y="147" width="56" height="4" rx="2" fill="#0B1020"/>
+      <!-- bottom nav -->
+      <circle cx="34" cy="178" r="3" fill="#38BDF8"/>
+      <circle cx="62" cy="178" r="3" fill="#334155"/>
+      <circle cx="90" cy="178" r="3" fill="#334155"/>
+    </g>
+
+    <!-- Phone 2 (Right) -->
+    <g transform="translate(276 50)">
+      <rect width="124" height="202" rx="20" fill="#0D1021" stroke="#A855F7" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="42" y="8" width="40" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="14" y="26" width="58" height="6" rx="3" fill="#E2E8F0" opacity="0.8"/>
+      <circle cx="100" cy="29" r="8" fill="#1E1635" stroke="#A855F7" stroke-width="0.9"/>
+      <!-- chart bars -->
+      <rect x="14" y="44" width="96" height="64" rx="10" fill="#111629" stroke="#1E293B"/>
+      <rect x="26" y="78" width="10" height="20" rx="3" fill="#38BDF8" opacity="0.7"/>
+      <rect x="42" y="64" width="10" height="34" rx="3" fill="#A855F7" opacity="0.85"/>
+      <rect x="58" y="70" width="10" height="28" rx="3" fill="#38BDF8" opacity="0.75"/>
+      <rect x="74" y="54" width="10" height="44" rx="3" fill="#F05A3F" opacity="0.9"/>
+      <rect x="90" y="68" width="10" height="30" rx="3" fill="#A855F7" opacity="0.7"/>
+      <!-- list rows -->
+      <rect x="14" y="120" width="96" height="20" rx="6" fill="#13192B"/>
+      <rect x="22" y="127" width="46" height="5" rx="2.5" fill="#475569"/>
+      <rect x="82" y="127" width="20" height="5" rx="2.5" fill="#38BDF8"/>
+      <rect x="14" y="146" width="96" height="20" rx="6" fill="#13192B"/>
+      <rect x="22" y="153" width="54" height="5" rx="2.5" fill="#475569"/>
+      <rect x="82" y="153" width="20" height="5" rx="2.5" fill="#F05A3F"/>
+      <rect x="38" y="186" width="48" height="4" rx="2" fill="#334155"/>
+    </g>
+
+    <!-- Bottom label bar -->
+    <rect x="24" y="262" width="150" height="22" rx="11" fill="#101B2E" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.65"/>
+    <text x="99" y="276" text-anchor="middle" fill="#38BDF8" font-family="'Inter','Segoe UI',sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.8">FLUTTER APPS</text>
+    <text x="496" y="276" text-anchor="end" fill="#475569" font-family="'JetBrains Mono',monospace" font-size="9">SLOT 02 · PLACEHOLDER</text>
+  </g>
+  <rect x="1" y="1" width="518" height="298" rx="16" stroke="#263148" stroke-width="1.2"/>
+</svg>
